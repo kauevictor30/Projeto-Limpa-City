@@ -1,0 +1,6 @@
+<svg width="150" height="40" viewBox="0 0 150 40" xmlns="http://www.w3.org/2000/svg" fill="#14B8A6">
+    <rect x="0" y="10" width="20" height="20" rx="4">
+        <animate attributeName="y" values="10;5;10" dur="1s" repeatCount="indefinite" />
+    </rect>
+    <text x="30" y="28" font-family="Arial, sans-serif" font-size="20" font-weight="bold">Limpa City</text>
+</svg>
