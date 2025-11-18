@@ -9,7 +9,7 @@
 
   <footer class="footer sm:footer-horizontal text-neutral-content p-10 bg-[#017373]">
     <aside class="w-[80%]">
-      <img class="w-50" src="../../assets/Logo.svg" alt="">
+      <img class="w-50" src="../assets/Logo.svg" alt="">
       <p class="text-sm w-[100%] text-justify">
         Promovendo saneamento básico e preservação ambiental urbana através da tecnologia. Juntos por uma cidade mais
         limpa e sustentável.
@@ -35,6 +35,8 @@
       </div>
     </nav>
   </footer>
+
+  
 </template>
 
 <style scoped>

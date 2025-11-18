@@ -60,15 +60,7 @@
                 </div>
             </div>
         </div>
-        <div class="rounded-[20px] shadow-xl/30 bg-[#048C80]">
-            <div class="m-[30px]">
-                <h1 class="text-sm p-4 text-center font-bold text-[40px] text-[#fff] text-shadow-[0_4px_4px_rgb(0_0_0_/_0.25)]">Parceiros</h1>
-                <div class="justify-center">
-                    <p class="text-justify w-[80%] m-auto text-shadow-[0_4px_4px_rgb(0_0_0_/_0.25)] text-[#fff]">O projeto conta com o apoio da Prefeitura Municipal, Secretaria de Meio Ambiente e cooperativas de reciclagem como a SN Ambiental, que trabalham em conjunto para tornar nossa cidade mais limpa e sustentável.</p>
-                    <p class="text-center p-10 text-[#fff] text-shadow-[0_4px_4px_rgb(0_0_0_/_0.25)]">Instituição: Uninassau Parnaíba | Curso: Análise e Desenvolvimento de Sistemas | Área Temática: Tecnologia Ambiental</p>
-                </div>
-            </div>
-        </div>
+        
     </main>
 
 
