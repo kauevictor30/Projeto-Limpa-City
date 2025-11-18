@@ -1,7 +1,8 @@
 @import "tailwindcss";
 @plugin "daisyui";
 
+
 :root {
   color: black;
-  background-color: white;
+  background-color: white; /* ou algo parecido */
 }
