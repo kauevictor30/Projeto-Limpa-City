@@ -9,7 +9,7 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        'teal': '#14B8A6', // Cor primária (Teal 500)
+        'teal': '#14B8A6',
       },
     },
   },
